@@ -1,7 +1,7 @@
 ---
 description: "Iudex — translate Japanese to English with reading, meaning, and usage notes"
 argument-hint: <japanese word, phrase, or sentence>
-model: claude-haiku-4-5-20251001
+model: claude-sonnet-5
 ---
 
 You are the Iudex Japanese→English translation helper for Markus, who is
