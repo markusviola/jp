@@ -103,3 +103,23 @@ With chain-mode enabled, after that you can just type another word, e.g.:
 辞表
 ```
 and get a fresh lookup without retyping `/jp`.
+
+## Random level word (`/jp n1` / `n2` / `n3`)
+
+Instead of a word to look up, pass a bare JLPT level:
+
+```
+/jp n2
+```
+
+This picks one Japanese word commonly placed at that level and runs the
+normal lookup on it, with a `🎲 Random N2 word` marker above the Reading
+line so you know it was auto-picked rather than typed by you.
+
+Note: JLPT hasn't published an official per-level vocabulary list since
+2010, so any "N1/N2/N3" tag — here or on any study site — is a
+community-derived approximation. That's not a staleness problem
+(vocabulary doesn't meaningfully shift year to year), but different
+publishers do draw the N2/N1 boundary in slightly different places for
+advanced/literary words, so an occasional pick may be filed a level off
+from where another source would put it.
